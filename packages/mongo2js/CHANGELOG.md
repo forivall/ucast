@@ -9,6 +9,39 @@ All notable changes to this project will be documented in this file.
 
 * ensures that `toJSON` is not called on primitives ([#54](https://github.com/stalniy/ucast/issues/54)) ([cc70754](https://github.com/stalniy/ucast/commit/cc707543119ba4278e63b2ee7894460756f3e61d))
 
+## [3.0.0](https://github.com/forivall/ucast/compare/@ucast/mongo2js@2.0.0...@ucast/mongo2js@3.0.0) (2026-04-28)
+
+
+### ⚠ BREAKING CHANGES
+
+* supports ES2020+ only
+
+### Features
+
+* ensures that `toJSON` is not called on primitives ([#54](https://github.com/forivall/ucast/issues/54)) ([cc70754](https://github.com/forivall/ucast/commit/cc707543119ba4278e63b2ee7894460756f3e61d))
+* **esm:** adds ESM support via dual loading in package.json for latest Node.js version ([c730f95](https://github.com/forivall/ucast/commit/c730f9598a4c62589c612403c0ac59ba4aa1600e)), closes [#10](https://github.com/forivall/ucast/issues/10)
+* **filter:** makes it possible to check complex values like ObjectId and Dates ([79a8a49](https://github.com/forivall/ucast/commit/79a8a498387e0eba9adb1ebb147e7f25c39e9498))
+* **mongo2js:** adds `squire` function for primitives and renames `filter` to `guard` ([683d813](https://github.com/forivall/ucast/commit/683d81367e60282d0828f5b3e2fe1603c27f8f4e)), closes [#9](https://github.com/forivall/ucast/issues/9)
+* **mongo2js:** adds support for compound operators in primitive mongo query ([a4273a6](https://github.com/forivall/ucast/commit/a4273a63a9442a130225681cfca75326c9799f42))
+* **translator:** creates mongo to js package ([383143b](https://github.com/forivall/ucast/commit/383143bc6e96e7c8af07f874bf3f3ad464c34db1))
+
+
+### Bug Fixes
+
+* adds typings to ESM exports in package.json ([1ffb703](https://github.com/forivall/ucast/commit/1ffb7033a6d70ee4eb5f9d3178bcb4df37da835e))
+* ensure getValueByPath returns undefined on incomplete path traversal ([#65](https://github.com/forivall/ucast/issues/65)) ([6f4c2db](https://github.com/forivall/ucast/commit/6f4c2dbcba045e7ce7599c523eec6ec5529869a2))
+* marks packages as commonjs by default with a separate ESM entry ([a3f4896](https://github.com/forivall/ucast/commit/a3f48961a93b5951cb92d9954297cd12754d3ff1))
+* **mongo2js:** removes `workspace:` protocol from deps ([5b6862d](https://github.com/forivall/ucast/commit/5b6862d2c15573baf9578761372f0d19614922de))
+* **package:** upgrades to the latest @ucast/js ([4d387d3](https://github.com/forivall/ucast/commit/4d387d3c22e9f4682f32c246111f69c2f92f3964))
+* remove type commonjs from package.json to improve webpack compat ([#28](https://github.com/forivall/ucast/issues/28)) ([6b1ad28](https://github.com/forivall/ucast/commit/6b1ad289d7b4f9945f08f29efd952069efd6c8c9))
+* updates metadata in package.json ([2fa89f5](https://github.com/forivall/ucast/commit/2fa89f573eeb033c657b7c54b4640a856859f766))
+
+
+### Code Refactoring
+
+* drop ES5M and UMD builds ([#77](https://github.com/forivall/ucast/issues/77)) ([14b8279](https://github.com/forivall/ucast/commit/14b8279fa0dbd25d761ce7990afe692ae5bdbb95))
+* migrates to latest eslint/typescript ([#61](https://github.com/forivall/ucast/issues/61)) ([405bcca](https://github.com/forivall/ucast/commit/405bcca1dfc0cc4b8c3fe349e7110ce767633b47))
+
 ## [2.0.0](https://github.com/stalniy/ucast/compare/@ucast/mongo2js@1.4.1...@ucast/mongo2js@2.0.0) (2026-04-24)
 
 
